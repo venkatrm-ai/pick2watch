@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Pick2Watch",
+  "version": "0.4.0",
+  "description": "See IMDb ratings, genre and runtime while browsing Netflix, so you can pick what to watch faster.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.omdbapi.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.netflix.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

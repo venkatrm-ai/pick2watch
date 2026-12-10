@@ -1,0 +1,80 @@
+.netflix-imdb-helper-badge {
+  position: absolute;
+  z-index: 20;
+  top: 8px;
+  left: 8px;
+  display: inline-block;
+  padding: 4px 7px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  background: rgba(18, 18, 18, 0.92);
+  color: #f5c518;
+  font: 600 12px/1.2 Arial, sans-serif;
+  letter-spacing: 0;
+  white-space: nowrap;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+  pointer-events: auto;
+  user-select: none;
+  cursor: help;
+}
+
+.netflix-imdb-helper-popover {
+  position: fixed;
+  z-index: 2147483647;
+  width: max-content;
+  max-width: min(260px, calc(100vw - 16px));
+  padding: 9px 11px;
+  border: 1px solid rgba(245, 197, 24, 0.45);
+  border-radius: 6px;
+  background: rgba(20, 20, 20, 0.98);
+  color: #f5f5f5;
+  font: 12px/1.35 Arial, sans-serif;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.65);
+  pointer-events: auto;
+}
+
+.netflix-imdb-helper-popover[hidden] {
+  display: none;
+}
+
+.netflix-imdb-helper-popover::after {
+  position: absolute;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 1px solid rgba(245, 197, 24, 0.45);
+  border-bottom: 1px solid rgba(245, 197, 24, 0.45);
+  background: #141414;
+  content: "";
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.netflix-imdb-helper-popover.is-above::after {
+  bottom: -5px;
+}
+
+.netflix-imdb-helper-popover.is-below::after {
+  top: -5px;
+  transform: translateX(-50%) rotate(225deg);
+}
+
+.netflix-imdb-helper-popover-row {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 8px;
+}
+
+.netflix-imdb-helper-popover-row + .netflix-imdb-helper-popover-row {
+  margin-top: 3px;
+}
+
+.netflix-imdb-helper-popover-label {
+  color: #f5c518;
+  font-weight: 700;
+}
+
+/* The logical tile becomes the badge's positioning box. This does not alter
+   Netflix's title text, controls, links, or click behavior. */
+[data-netflix-imdb-processed="true"] {
+  position: relative;
+}

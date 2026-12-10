@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pick2Watch settings</title>
+    <style>
+      body { max-width: 620px; margin: 40px auto; padding: 0 20px; font: 16px/1.5 Arial, sans-serif; color: #222; }
+      label { display: block; margin-bottom: 6px; font-weight: 700; }
+      input { box-sizing: border-box; width: 100%; padding: 10px; font: inherit; }
+      button { margin-top: 14px; padding: 9px 16px; font: inherit; cursor: pointer; }
+      #status { min-height: 24px; margin-top: 12px; }
+      code { background: #f1f1f1; padding: 2px 4px; }
+    </style>
+  </head>
+  <body>
+    <h1>Pick2Watch</h1>
+    <p><strong>Less browsing. More watching.</strong></p>
+    <p>Enter your OMDb API key. Chrome stores it in this extension's local storage; it is not written to a project file.</p>
+    <label for="api-key">OMDb API key</label>
+    <input id="api-key" type="password" autocomplete="off" spellcheck="false">
+    <button id="save" type="button">Save API key</button>
+    <p id="status" role="status" aria-live="polite"></p>
+    <p>After saving, refresh your Netflix tab. Get a key from <code>omdbapi.com/apikey.aspx</code>.</p>
+    <script src="options.js"></script>
+  </body>
+</html>
