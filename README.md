@@ -2,7 +2,7 @@
 
 **Less browsing. More watching.**
 
-Pick2Watch adds useful movie and show information directly while you browse Netflix, helping you decide what to watch without repeatedly switching between Netflix and IMDb.
+We often get confused which movie or show to watch as we browse through numerous listings in netflix. Pick2Watch adds useful movie and show information (like IMDB rating) directly while you browse Netflix, helping you decide what to watch without repeatedly switching between Netflix and IMDb.
 
 Pick2Watch is an experimental Chrome extension for an early friends/beta release. It is not affiliated with, endorsed by, or sponsored by Netflix, IMDb, or OMDb.
 
@@ -29,7 +29,7 @@ Pick2Watch is an experimental Chrome extension for an early friends/beta release
 
 - Google Chrome or another compatible Chromium browser.
 - A Netflix account.
-- Your own activated OMDb API key.
+- Your own activated OMDb API key (required to fetch IMDB rating).
 
 Pick2Watch does not include an API key. Each user configures their own key locally.
 
@@ -44,7 +44,7 @@ These steps assume you have never installed an unpacked Chrome extension.
 5. Select the Pick2Watch folder—the folder containing `manifest.json`.
 6. Confirm that **Pick2Watch** appears and is enabled.
 7. Click **Details**, then **Extension options** to open Pick2Watch settings.
-8. Request your personal API key from [OMDb API Key](https://www.omdbapi.com/apikey.aspx), then open the activation link OMDb sends by email. The API key and the email's `VERIFYKEY` activation value are different.
+8. Request your personal API key from [OMDb API Key](https://www.omdbapi.com/apikey.aspx), then open the activation link OMDb sends by email. The API key and the email's `VERIFYKEY` activation value are different. Helpful Tip: Ensure at least 2 letters in first and last name fields while requesting API key. Or else it might just fail even after corrections. At worst, write to the owner of the site whose email is listed at the bottom of the page. 
 9. Paste the activated API key into Pick2Watch and click **Save API key**.
 10. Open Netflix, or refresh any Netflix tab that was already open.
 
