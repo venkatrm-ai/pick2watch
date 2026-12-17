@@ -4,7 +4,7 @@
 
 We often get confused which movie or show to watch as we browse through numerous listings in netflix. Pick2Watch adds useful movie and show information (like IMDB rating) directly while you browse Netflix, helping you decide what to watch without repeatedly switching between Netflix and IMDb.
 
-Pick2Watch is an experimental Chrome extension for an early friends/beta release. Requires Google Chrome on a computer. Pick2Watch doesn’t work in Chrome on Android or in the Netflix mobile app. It is not affiliated with, endorsed by, or sponsored by Netflix, IMDb, or OMDb. Works only on desktop
+Pick2Watch is an experimental Chrome extension for an early friends/beta release. Requires Google Chrome on a computer. Pick2Watch doesn’t work in Chrome on Android or in the Netflix mobile app. It is not affiliated with, endorsed by, or sponsored by Netflix, IMDb, or OMDb. 
 
 ## What Pick2Watch does
 
